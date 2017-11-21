@@ -1,5 +1,6 @@
 Requisitos: Tener instalado Node
 1. Clonar repositorio
+2. Pararte sobre el branch front-service
 2. Ir a la consola
 3. Pararse sobre la carpeta que se clono
 4. CD airline-development-security-front
