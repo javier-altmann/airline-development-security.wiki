@@ -1,3 +1,4 @@
+Requisitos: Tener instalado Node
 1. Clonar repositorio
 2. Ir a la consola
 3. Pararse sobre la carpeta que se clono
